@@ -1,17 +1,18 @@
 ## Current roadmap
  
 ### Releases 
-- every 6 to 13 weeks (see  [Milestones](https://github.com/winpython/winpython/milestones))
+- every 8 to 16 weeks (see  [Milestones](https://github.com/winpython/winpython/milestones))
 - direction followed : 
   - **Education**: IDE, SQL tools, notebook tutorials, graphics and interactivity, Operations Research
   - **Data Science**: Pandas, StatsModels, SQL, Machine Learning, Deep Learning, Web Scraping, SpreadSheets
-  - **Open Science**: Jupyter/Ipython, the Browser to do and share everything, containers
+  - **Open Science**: Jupyter/Ipython/Jupyterlab, the Browser to do and share everything
+  - **Technology**: push only one bleeding-edge thing at a time
 
 ### Plan to keep alive and improving Winpython
 - **simplicity**:
    - examples and tutorials in "Notebook" format,
    - complete out-of-the-box,
-   - promote and use the 'standard' python packaging tools.
+   - promote and use the 'standard' python packaging tools,
 - **flexibility**:
    - easy to tweak in a "portable" way (zip and distribute your "mod" Winpython),
    - several official versions, to match different user needs, 

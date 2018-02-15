@@ -13,4 +13,13 @@ Downloaded the appropriate wheels from Christophe Gohlke's site (first installin
 
 There was a small error message to the console: "libpng warning: iCCP: known incorrect sRGB profile", but the interactive program seemed to work OK.
 
+***
 
+OS: Windows 8.1 64-bit
+Distribution: WinPython 3.6.2.0 64-bit (QT5)
+
+Update: I made this work with QT5 and Python 3.6 by:
+1. Setting the environment variables ETS_TOOLKIT=qt4 , QT_API=pyside
+2. Fetching and installing the latest PySide wheel for Python 3.6 from Gohlke's site
+
+Again, some warning messages to the console but the example Mayavi application GUI (mlab_interactive_dialog.py) worked just fine.

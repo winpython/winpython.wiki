@@ -26,11 +26,11 @@ Since Winpython of March 2015, all packages installed via `pip` are also visible
 # Installing via 'pip' from github
 
 for a given release of a project (when it exists)
-````bash
+``` bash
 pip install https://github.com/vispy/vispy/archive/v0.4.0.zip
 ```
 
 for the current master version of a project
-```bash
+``` bash
 pip install https://github.com/yhat/rodeo/zipball/master
 ```

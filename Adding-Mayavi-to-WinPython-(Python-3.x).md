@@ -15,7 +15,7 @@ There was a small error message to the console: "libpng warning: iCCP: known inc
 
 ***
 
-OS: Windows 8.1 64-bit
+OS: Windows 8.1 64-bit, Windows 10 64-bit
 Distribution: WinPython 3.6.2.0 64-bit (QT5)
 
 Update: I made this work with QT5 and Python 3.6 by:

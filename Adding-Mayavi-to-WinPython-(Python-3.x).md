@@ -7,7 +7,7 @@ Distribution: WinPython 3.5.2.3 64-bit (QT4)
 
 **Procedure**
 
-Downloaded the appropriate wheels from Christophe Gohlke's site (first installing VTK, traits, traitsui and a few other ETS packages, just to be sure, then finally mayavi 4.5.0 itself). I dragged and dropped the wheels into the WinPython Control Panel. Downloaded and ran a test program from the Mayavi website to make interactive dialogs. The program worked perfectly.
+Downloaded the appropriate wheels from [Christophe Gohlke's site](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (first installing VTK, traits, traitsui and a few other ETS packages, just to be sure, then finally mayavi 4.5.0 itself). I dragged and dropped the wheels into the WinPython Control Panel. Downloaded and ran a test program from the Mayavi website to make interactive dialogs. The program worked perfectly.
 
 **Notes**
 

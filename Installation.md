@@ -28,7 +28,7 @@ Registering your WinPython installation will:
  - register WinPython as a standard Python distribution in the registry (the same way as the standard Python Windows installers will do)
 
 ## connecting to VS Code 
-see [VSCode](#VSCode) page
+see [VSCode](VSCode) page
 
 ## Unregistration
 

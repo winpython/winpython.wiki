@@ -5,10 +5,10 @@ WinPython [Package and Changelogs](https://github.com/winpython/winpython/tree/m
 
 WinPython Branch | Description
 ----------|------------
-WinPython 3.7 (Qt5) Status | Alpha
+WinPython 3.7 (Qt5) Status | Maturing
 WinPython 3.6Ps2 (PySide2) Status | Alpha
 WinPython 3.6Qt5 Status | Mature 
-WinPython 3.5Qt5 Status | Mature (support ended Q1 2018)
+WinPython 3.5Qt5 Status | Legacy (support ended Q1 2018)
 WinPython 3.6 (Qt4) Status | Legacy (support ended April 2017)
 WinPython 3.5 (Qt4) Status | Legacy (support ended November 2016) 
 WinPython 3.4Qt5 Status | Legacy (direct support ended April 2017)

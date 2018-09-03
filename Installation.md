@@ -4,7 +4,7 @@ As some packages were built using Microsoft Visual Studio, you may have to insta
 
 - WinPython 2.7 32bit: [Microsoft Visual C++ 2008 Redistributable Package (x86)](http://www.microsoft.com/en-us/download/details.aspx?id=29)
 - WinPython 2.7 64bit: [Microsoft Visual C++ 2008 Redistributable Package (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=15336)
-- WinPython 3.5 and 3.6 (on non-Windows 10 platforms): [Microsoft Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=49984)
+- WinPython 3.5 and 3.6 (on non-Windows 10 platforms): [Microsoft Visual C++ Redistributable for Visual Studio 2017](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)  (vc_redist_x86.exe for WinPython 32bit, vc_redist_x64.exe for Winpython 64bit)
 
 # Installation
 
@@ -26,6 +26,9 @@ Registering your WinPython installation will:
  - register Python icons in Windows explorer
  - add context menu entries Edit with IDLE and Edit with Spyder for `.py` files
  - register WinPython as a standard Python distribution in the registry (the same way as the standard Python Windows installers will do)
+
+## connecting to VS Code 
+see [VSCode](#VSCode) page
 
 ## Unregistration
 

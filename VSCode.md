@@ -33,10 +33,12 @@ Option1:
         "editor.quickSuggestions": false
     },
     "python.jediEnabled": false
-}````
+}
+````
    
 
-Option2: register winpython: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367430225
+Option2: 
+- register winpython: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367430225
 
 
 nota: 

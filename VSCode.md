@@ -2,7 +2,9 @@
 
 have a vscode and install the python extension.
 
-currently two options:
+Currently two options:
+
+Option1:
 - set the full path to winpython in your VScode setting: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367429708
   - open the VScode menu "file->preferences->settings"
    -in the settings window, reight-click on the "..." at the rigt o fthe "user settings" line and choose "open settings.json"
@@ -34,7 +36,7 @@ currently two options:
 }````
    
 
--  or register winpython: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367430225
+Option2: register winpython: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367430225
 
 
 nota: 

@@ -43,3 +43,8 @@ Option2:
 
 nota: 
 - Jedi is our classic completer, that SPyder-4 and VSCode tends to replace per "Microsoft langage server"
+
+to make it work:
+- create a file toto.py with print('hello') in it
+- save it 
+- right -clik run-it in a python terminal (see https://www.youtube.com/watch?v=6YLMWU-5H9o at around 5'

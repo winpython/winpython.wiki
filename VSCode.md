@@ -1,3 +1,41 @@
 # Making VS Code recognizing Winpython
 
-described here : https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367430225
+have a vscode and install the python extension.
+
+currently two options:
+- set the full path to winpython in your VScode setting: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367429708
+  - open the VScode menu "file->preferences->settings"
+   -in the settings window, reight-click on the "..." at the rigt o fthe "user settings" line and choose "open settings.json"
+    - complete or create the line python.pythonPath:
+````
+ "python.pythonPath": "C:\\WinP\\bd37\\bu\\winp64-3.7.x.0\\python-3.7.1rc2.amd64\\python.exe",
+````
+     - full example:
+````
+{
+    "python.pythonPath": "C:\\WinP\\bd37\\bu\\winp64-3.7.x.0\\python-3.7.1rc2.amd64\\python.exe",
+    "workbench.colorTheme": "Visual Studio Dark",
+    "editor.minimap.enabled": true,
+    "python.linting.pylintArgs": [
+        "--disable=C0301", // Line too long
+        "--disable=C0103", // Invalid function name"
+        "--disable=C0303", // Trailing whitespace
+        "--disable=C0111" // :Missing function docstrin"
+    ],
+    "editor.renderWhitespace": "none",
+    "editor.renderControlCharacters": true,
+    "[cpp]": {
+        "editor.quickSuggestions": false
+    },
+    "[c]": {
+        "editor.quickSuggestions": false
+    },
+    "python.jediEnabled": false
+}````
+   
+
+-  or register winpython: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367430225
+
+
+nota: 
+- Jedi is our classic completer, that SPyder-4 and VSCode tends to replace per "Microsoft langage server"

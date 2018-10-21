@@ -44,9 +44,10 @@ Option 2:
 Option3: 
 - register winpython: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367430225
 
-
 nota: 
-- Jedi is our classic completer, that SPyder-4 and VSCode tends to replace per "Microsoft langage server"
+- the user "settings.json" of VSCode is in "C:\Users\[your_profile]\AppData\Roaming\Code\User, for a VSCODE windows install,
+- a VSCODE systems install brings automatic updates,
+- Jedi is our classic completer, that Spyder-4 and VSCode tends to replace per "Microsoft langage server"
 
 to make it work:
 - create a file toto.py with print('hello') in it

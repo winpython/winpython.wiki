@@ -2,7 +2,9 @@
 
 have a vscode and install the python extension.
 
-Currently two options:
+Currently three options:
+
+
 
 Option1:
 - set the full path to winpython in your VScode setting: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367429708
@@ -35,9 +37,11 @@ Option1:
     "python.jediEnabled": false
 }
 ````
-   
+Option 2: 
+- launch you favorite "winpython command prompt"
+- type "code" to lauch vscode, and do <Ctrl>+<Shift>+P to select the current Python interpreter in the path
 
-Option2: 
+Option3: 
 - register winpython: https://github.com/Microsoft/vscode-python/issues/784#issuecomment-367430225
 
 

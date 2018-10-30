@@ -10,6 +10,13 @@ As some packages were built using Microsoft Visual Studio, you may have to insta
 
 As WinPython is a portable distribution, the installer only copies compressed files to the specified destination directory. To *install* in terms of *register* your distribution in the system, see the section [Registration](#Registration) on this page.
 
+As (currently) a NSIS installer, you can uncompress it via command line, with options:
+- "/S" for silent install,
+- "/D" for final Directory.
+
+Example:
+WinPython32-3.7.0.2Zero.exe /S /D=Z:\WPy-3702
+
 # Settings
 
 All installed Python packages store their settings in `[WINPYTHON_DIR]\settings` instead of a user profile directory (e.g. `C:\Users\username`), hence allowing to move your settings with your favorite distribution, in a portable way. This is the default behavior but it can be changed by simply removing the `[WINPYTHON_DIR]\settings` folder, forcing WinPython to use the user profile directory instead. 

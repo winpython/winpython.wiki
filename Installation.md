@@ -12,10 +12,12 @@ As WinPython is a portable distribution, the installer only copies compressed fi
 
 As (currently) a NSIS installer, you can uncompress it via command line, with options:
 - "/S" for silent install,
-- "/D" for final Directory.
+- "/D" for final Directory  until october 2018 (NullSoft installer),
+- "/DIR" for final Directory  after october 2018 (Inno Setup installer),
 
 Example:
 WinPython32-3.7.0.2Zero.exe /S /D=Z:\WPy-3702
+WinPython32-3.7.1.0Zero.exe /S /DIR=Z:\WPy-3702
 
 # Settings
 

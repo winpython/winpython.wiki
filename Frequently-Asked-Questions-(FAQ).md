@@ -16,3 +16,7 @@ The issues are of two kinds:
 Two scripts allow you to switch of default compiler:
 - winpython-xxbit-x.x.x.x\scripts\make_cython_use_vc.bat = to switch to Visual Studio Compiler 
 - winpython-xxbit-x.x.x.x\scripts\make_cython_use_mingw.bat = to switch to mingw Compiler
+
+#### multi-user (student classroom) installation
+There are several reported examples.
+One is documented there : https://github.com/winpython/winpython/issues/637#issuecomment-436236840

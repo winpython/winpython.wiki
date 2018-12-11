@@ -7,7 +7,7 @@ Winpython comes with quite a few included programs, here is a list with some exp
   * [Qt Demo](http://qt-project.org/doc/qt-4.8/qtdemo.html) (`Qt Demo.exe`) - Usage examples of qt
   * [Qt Designer](https://qt-project.org/doc/qt-4.8/designer-manual.html) (`Qt Designer.exe`) - Create Qt-GUIs
   * [Qt Linguist](https://qt-project.org/doc/qt-4.8/linguist-manual.html) (`Qt Linguist.exe`) - Translating Qt programs
-  * [Spyder light] (`Spyder (light).exe`) - Spyder will be started without loading Addons automatically
+  * [Spyder light](`Spyder (light).exe`) - Spyder will be started without loading Addons automatically
   * [Spyder](https://www.spyder-ide.org/) (`Spyder.exe`) - Most popular Python-IDE in the scientific context.
   * WinPython Command Prompt (`WinPyton Command Prompt.exe`) - A command shell with loaded Winpython programs (all installed programs too, e.g. pip, nose, etc.)
   * [[WinPython Control Panel]] (`WinPyton Control Panel.exe`)

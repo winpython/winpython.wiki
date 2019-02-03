@@ -5,8 +5,10 @@ WinPython [Package and Changelogs](https://github.com/winpython/winpython/tree/m
 
 WinPython Branch | Description
 ----------|------------
+WinPython 3.8 Status | t.b.d. if there will be a PyQt5, a Pyside2, a Qt-less version, in October 2019
 WinPython 3.7 (Qt5) Status | Maturing
-WinPython 3.7Ps2 (PySide2) Status | Beta
+WinPython 3.7Ps2 (PySide2) Status | Beta (will go up to Pyside2-5.14)
+WinPython 3.6Ps2 (PySide2) Status | Beta (will remain at Pyside2-5.12.1)
 WinPython 3.6Qt5 Status | Mature
 WinPython 3.5Qt5 Status | Legacy (support ended Q1 2018)
 WinPython 3.6 (Qt4) Status | Legacy (support ended April 2017)

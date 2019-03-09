@@ -14,9 +14,9 @@ WinPython 3.5Qt5 | Legacy (support ended Q1 2018)
 WinPython 3.6 (Qt4) | Legacy (support ended April 2017)
 WinPython 3.5 (Qt4) | Legacy (support ended November 2016) 
 WinPython 3.4Qt5 | Legacy (support ended April 2017)
-WinPython 3.4 Status | Legacy (Qt4) (support ended July 2016)
-WinPython 3.3 Status | Legacy (support ended June 2015)
-WinPython 2.7 Status | Legacy (support ended October 2015)
+WinPython 3.4 | Legacy (Qt4) (support ended July 2016)
+WinPython 3.3 | Legacy (support ended June 2015)
+WinPython 2.7 | Legacy (support ended October 2015)
 
 ### Other topics
 

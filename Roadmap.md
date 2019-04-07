@@ -1,24 +1,23 @@
 ## Current roadmap
  
 ### Releases 
-- every 8 to 16 weeks (see  [Milestones](https://github.com/winpython/winpython/milestones))
+- every 2 to 4 month (see  [Milestones](https://github.com/winpython/winpython/milestones))
 - direction followed : 
-  - **Education**: IDE, SQL tools, notebook tutorials, graphics and interactivity, Operations Research
-  - **Data Science**: Pandas, StatsModels, SQL, Machine Learning, Deep Learning, Web Scraping, SpreadSheets
-  - **Open Science**: Jupyter/Ipython/Jupyterlab, the Browser to do and share everything
-  - **Technology**: push only one bleeding-edge thing at a time
+  - **Education**: IDE, Scientific tools, SQL tools, Graphic tools, notebook tutorials
+  - **Data Science**: Pandas, Machine Learning, Deep Learning, Operations Research
+  - **Open Science**: Jupyterlab, the Browser to do and share everything
 
 ### Plan to keep alive and improving Winpython
 - **simplicity**:
-   - examples and tutorials in "Notebook" format,
    - complete out-of-the-box,
-   - promote and use the 'standard' python packaging tools,
-- **flexibility**:
-   - easy to tweak in a "portable" way (zip and distribute your "mod" Winpython),
-   - several official versions, to match different user needs, 
-   - buildable in the Cloud
-- **fun**:
-   - make "I built my own Winpython !" a simpler experience for advanced users,
-   - make contributing to Winpython easier:code & tutorials via github, google group and stackoverflow for answers, ...
+   - use the standard packaging tools,
+   - easy to tweak your way (zip and distribute your "mod" Winpython),
+- **maintainability**:
+   - keep WinPython code base to the minimum
+   - continuously simplify build system
+   - do only one bleeding-edge thing at a time
+- **relevance**:
+   - follow closely Python releases, 
+   - push Python envelop on Windows.
 
 Historical Roadmap is [here](https://sourceforge.net/p/winpython/wiki/Roadmap/)

@@ -5,7 +5,7 @@
 - direction followed : 
   - **Education**: IDE, Scientific tools, SQL tools, Graphic tools, notebook tutorials
   - **Data Science**: Pandas, Machine Learning, Deep Learning, Operations Research
-  - **Open Science**: Jupyterlab, the Browser to do and share everything
+  - **Open Science**: Jupyterlab, Dashboards, the Browser to do and share everything
 
 ### Plan to keep alive and improving Winpython
 - **simplicity**:

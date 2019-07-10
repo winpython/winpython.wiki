@@ -1,10 +1,16 @@
-# Requirements
+# Dependencies
 
 As some packages were built using Microsoft Visual Studio, you may have to install one of the following redistribution packages for WinPython 2.7 only:
 
 - WinPython 2.7 32bit: [Microsoft Visual C++ 2008 Redistributable Package (x86)](http://www.microsoft.com/en-us/download/details.aspx?id=29)
 - WinPython 2.7 64bit: [Microsoft Visual C++ 2008 Redistributable Package (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=15336)
 - WinPython 3.5 and 3.6 (on non-Windows 10 platforms): [Microsoft Visual C++ Redistributable for Visual Studio 2017](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)  (vc_redist_x86.exe for WinPython 32bit, vc_redist_x64.exe for Winpython 64bit)
+
+# Space requirements
+
+The full WinPython installer is about .5 GB, and it installs roughly 2.5 GB of files. 
+
+Because this includes tens of thousands of small files, WinPython may require over 10 GB additional space if installed on a drive with a large cluster size (e.g. USB drives or SD cards with ExFAT and 128KB clusters, which is the default for >=32GB drives). You can reduce the wasted slack space by reformatting your flash drive with smaller clusters.
 
 # Installation
 

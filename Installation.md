@@ -16,7 +16,7 @@ Because this includes tens of thousands of small files, WinPython may require ov
 
 As WinPython is a portable distribution, the installer only copies compressed files to the specified destination directory. To *install* in terms of *register* your distribution in the system, see the section [Registration](#Registration) on this page.
 
-As (currently) a NSIS installer, you can uncompress it via command line, with options:
+As (currently) a 7-Zip installer, you can uncompress it via command line, with options:
 
 - "-o C:\put-it-there -y" for silent install in final Directory "C:\put-it-there" after jannuary 2019 (7-zip auto-installer)
 

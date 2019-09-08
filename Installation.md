@@ -18,7 +18,7 @@ As WinPython is a portable distribution, the installer only copies compressed fi
 
 As (currently) a 7-Zip installer, you can uncompress it via command line, with options:
 
-- "-o C:\put-it-there -y" for silent install in final Directory "C:\put-it-there" after jannuary 2019 (7-zip auto-installer)
+- "-o C:\put-it-there -y" for silent install in final Directory "C:\put-it-there" after january 2019 (7-zip auto-installer)
 
 - "/VERYSILENT" for silent install and "/DIR" for final Directory  after october 2018 (Inno Setup installer),
 

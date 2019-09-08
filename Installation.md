@@ -4,11 +4,11 @@ As some packages were built using Microsoft Visual Studio, you may have to insta
 
 - WinPython 2.7 32bit: [Microsoft Visual C++ 2008 Redistributable Package (x86)](http://www.microsoft.com/en-us/download/details.aspx?id=29)
 - WinPython 2.7 64bit: [Microsoft Visual C++ 2008 Redistributable Package (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=15336)
-- WinPython 3.5 and 3.6 (on non-Windows 10 platforms): [Microsoft Visual C++ Redistributable for Visual Studio 2017](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)  (vc_redist_x86.exe for WinPython 32bit, vc_redist_x64.exe for Winpython 64bit)
+- WinPython 3.5 and after (on non-Windows 10 platforms): [Microsoft Visual C++ Redistributable for Visual Studio 2017](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)  (vc_redist_x86.exe for WinPython 32bit, vc_redist_x64.exe for Winpython 64bit)
 
 # Space requirements
 
-The full WinPython installer is about .5 GB, and it installs roughly 2.5 GB of files. 
+The full WinPython installer is about .7 GB, and it installs roughly 3 GB of files. 
 
 Because this includes tens of thousands of small files, WinPython may require over 10 GB additional space if installed on a drive with a large cluster size (e.g. USB drives or SD cards with ExFAT and 128KB clusters, which is the default for >=32GB drives). You can reduce the wasted slack space by reformatting your flash drive with smaller clusters.
 
@@ -18,8 +18,11 @@ As WinPython is a portable distribution, the installer only copies compressed fi
 
 As (currently) a NSIS installer, you can uncompress it via command line, with options:
 
-- "/S" for silent install and "/D" for final Directory  until october 2018 (NullSoft installer),
+- "-o C:\put-it-there -y" for silent install in final Directory "C:\put-it-there" after jannuary 2019 (7-zip auto-installer)
+
 - "/VERYSILENT" for silent install and "/DIR" for final Directory  after october 2018 (Inno Setup installer),
+
+- "/S" for silent install and "/D" for final Directory  until october 2018 (NullSoft installer),
 
 Example:
 - WinPython32-3.7.0.2Zero.exe /S /D=Z:\WPy-3702

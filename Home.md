@@ -5,11 +5,12 @@ WinPython [Package and Changelogs](https://github.com/winpython/winpython/tree/m
 
 WinPython Branch | Status
 ----------|------------
-WinPython 3.8 | Alpha
+WinPython 3.8 | Beta
+WinPython 3.7cod (VScode) | Maturing
+WinPython 3.7Ps2 (PySide2) | Maturing (will go up to Pyside2-5.14)
 WinPython 3.7 (Qt5) | Mature 
-WinPython 3.7Ps2 (PySide2) | Beta (will go up to Pyside2-5.14)
-WinPython 3.6Ps2 (PySide2) | Beta (will remain at Pyside2-5.12.1)
-WinPython 3.6Qt5 | Mature (support ends Q2 2019)
+WinPython 3.6Ps2 (PySide2) | Legacy (will remain at Pyside2-5.12.1)
+WinPython 3.6Qt5 | Legacy (support ended Q2 2019)
 WinPython 3.5Qt5 | Legacy (support ended Q1 2018)
 WinPython 3.6 (Qt4) | Legacy (support ended April 2017)
 WinPython 3.5 (Qt4) | Legacy (support ended November 2016) 

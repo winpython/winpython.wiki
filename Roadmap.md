@@ -5,19 +5,19 @@
 - direction followed : 
   - **Education**: IDE, Scientific tools, SQL tools, Graphic tools, notebook tutorials
   - **Data Science**: Pandas, Machine Learning, Deep Learning, Operations Research
-  - **Open Science**: Jupyterlab, Dashboards, the Browser to do and share everything
+  - **Open Science**: Jupyterlab, Dashboards, REST/ASGI, ... the Browser to do and share everything
 
 ### Plan to keep alive and improving Winpython
 - **simplicity**:
    - complete out-of-the-box,
    - use the standard packaging tools,
-   - easy to tweak your way (zip and distribute your "mod" Winpython),
+   - easy to tweak your way (zip and distribute your "mod" WinPython),
 - **maintainability**:
    - keep WinPython code base to the minimum
    - continuously simplify build system
    - do only one bleeding-edge thing at a time
 - **relevance**:
    - follow closely Python releases, 
-   - push Python envelop on Windows.
+   - push Python envelop on Windows,
 
 Historical Roadmap is [here](https://sourceforge.net/p/winpython/wiki/Roadmap/)

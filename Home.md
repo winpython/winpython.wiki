@@ -5,7 +5,7 @@ WinPython [Package and Changelogs](https://github.com/winpython/winpython/tree/m
 
 WinPython Branch | Status
 ----------|------------
-WinPython 3.9 | Beta
+WinPython 3.9cod | Beta
 WinPython 3.8Ps2 (PySide2) | Alpha
 WinPython 3.8cod (VScode) | Mature
 WinPython 3.8 | Mature

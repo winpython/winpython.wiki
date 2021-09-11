@@ -26,3 +26,12 @@ Overriding the `PATH` environment variable is quite simple:
     PATH = D:\foobar
 
 That's it. 
+
+In addition all existing environment variables are available and the syntax allows using them with `%VAR_NAME%`.
+This allows, for instance, appending folder to the system path:
+
+```
+PATH = %PATH%;<MyFolderPath>;
+```
+
+The above will append `<MyFolderPath>` to the current system path.

@@ -1,3 +1,7 @@
+# VS Code Installation Folder
+
+Unzip VS Code ZIP file (See [VS Code Download](https://code.visualstudio.com/download), Look for the `.zip` in 64 Bit variant) into `<WinPythonInsFolder>/t/code`.
+
 # Making VS Code recognizing Winpython
 
 have a vscode and install the python extension.

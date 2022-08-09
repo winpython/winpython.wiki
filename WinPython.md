@@ -1,23 +1,20 @@
 ## Releases
 
 
-#### Current stable releases:
+#### Releases Download locations:
 
-- `WinPython 3.4 <http://sourceforge.net/projects/stonebig.u/files/Winpython_3.4>`_
-- `WinPython 3.5 <http://sourceforge.net/projects/stonebig.u/files/Winpython_3.5>`_
-- `WinPython 3.6 <http://sourceforge.net/projects/stonebig.u/files/Winpython_3.6>`_
+- https://sourceforge.net/projects/winpython/files
+- https://github.com/winpython/winpython/releases
 
 #### Minimal releases, WinPython**ZERO**:
 
-- do Provide only a minimimal subset: tkinter, pyodbc, pythonnet, ...
-- do exist also for `WinPython 2.7 <http://sourceforge.net/projects/stonebig.u/files/Winpython_2.7>`_
+- do Provide only the minimal structure: Icons, Scripts, SQLite-bro 
 
 
-## Flavors
+#### Big releases, Winpython 
 
-`Winpython_Flavors <http://sourceforge.net/projects/stonebig.u/files/Winpython_flavors>`_ are Winpython stable release augmented of a few packages or tools.
+- do provide a big all-in-one frozen-in-time Python stack
 
-#### Flavors Made : (one time) 
+#### Flavors 
 
-- FlavorKivy = Winpython 2014-10 + Kivy-1.8.0 + pygame-1.9.2a0 (games creation oriented)
-- FlavorIgraph = Winpython 2014-10 + pycairo-1.10.0 + python-igraph-0.7.0 (network analysis complement)
+- to try new concepts or big changes to come

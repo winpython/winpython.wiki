@@ -62,7 +62,9 @@ According to statement there is no way to `unregister`, i.e. `unassociate` file 
 
 ## Windows Vista, 7, 8 and 10
 
-WinPython works fine in Windows **7**, **8** and **10** just by extracting it to your favorite place.
+WinPython works fine in Windows **8**, **10** and **11** just by extracting it to your favorite place.
+Last version that is said to still work on Windows **7** should be WinPython64-3.8.9.0
+
 
 Older systems like Windows Server 2003, Windows XP and Windows Vista are no longer supported. You may are able to run your programs, but IPython (and thus Spyder) is defintely broken, unless you apply the workaround described in the next section. As we don't test our releases on these platforms we cannot guarantee incompatibilites and unexpected behavior.
 

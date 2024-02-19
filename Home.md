@@ -1,6 +1,8 @@
 Welcome to the winpython wiki!
 ### What's in WinPython?
 
+WinPython is a portable distribution of Python. In other words, even if it provides a working Python environment, WinPython does not install Python on your machine.
+
 WinPython [Package and Changelogs](https://github.com/winpython/winpython/tree/master/changelogs) describes the List of packages and changelogs per Release
 
 WinPython Branch | Status

@@ -1,6 +1,6 @@
-## WPPM command line utility
+## WinPython Package Manager
 
-WPPM (WinPython Package Manager) gives a few services to handle your WinPython Distribution:
+WPPM (WinPython Package Manager) is a command line utility that gives a few services to handle your WinPython Distribution:
 - type WPPM alone to display integrated help
 ```
 wppm

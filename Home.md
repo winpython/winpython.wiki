@@ -7,7 +7,7 @@ WinPython [Package and Changelogs](https://github.com/winpython/winpython/tree/m
 
 WinPython Branch | Status
 ----------|------------
-WinPython 3.14 | pre-alpha
+WinPython 3.14 | beta
 WinPython 3.13 | Mature
 WinPython 3.12 | Mature (support ends Q2 2025)
 WinPython 3.11 | Legacy (support ends Q2 2024)

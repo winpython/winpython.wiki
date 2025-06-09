@@ -18,6 +18,6 @@
    - do only one bleeding-edge thing at a time
 - **relevance**:
    - follow closely Python releases, 
-   - push Python envelop on Windows,
+   - move towards lockfiles and WheelHouse (ready to installed signed wheels)  
 
 Historical Roadmap is [here](https://sourceforge.net/p/winpython/wiki/Roadmap/)
